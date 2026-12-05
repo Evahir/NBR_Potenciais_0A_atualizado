@@ -12,7 +12,7 @@ t  = 0.3;                % Tempo de atuacao do sistema de protecao, s
 
 Df = 1.085;              % Fator de decremento
 Sf = 0.8;                % Fator de distribuicao
-Cp = 1.1;                % Fator de projecao (crescimento do sistema)
+Cp = 1.0;                % Fator de projecao (crescimento do sistema)
 
 Im_kA = Df*Sf*If*Cp;     % Corrente de malha simetrica eficaz [19], kA
 Imcd  = Im_kA*1000;      % Convertida para A (curta duracao) - usada no Anexo B
